@@ -36,11 +36,11 @@ En algunas ocasiones monitor para ver todo más claro
 
 También se hace uso de programas de edición como Visual Studio Code
 
-![Firefox](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/icono%20firefox.jpg)
+![Visual Studio Code](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/logo.png)
 
 Y navegadores como Firefox
 
-![Visual Studio Code](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/logo.png)
+![Firefox](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/icono%20firefox.jpg)
 
 ## ENLACES
 Enlaces importanes externos necesarios para las practicas
