@@ -64,7 +64,7 @@ Enlaces importanes externos necesarios para las practicas
 |  NOTA FINAL |   Enviado para calificar   |   Pendiente  |   Pendiente  |  Pendiente  |  Pendiente   |
 
 #### Otras cosas relevantes
-*Todo el contenido que aparece es público
+* Todo el contenido que aparece es público
 
  
 
