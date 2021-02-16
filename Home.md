@@ -5,14 +5,14 @@ Bienvenidos a mi wiki 2020-2021-LTAW-Practicas!
 
 ## BREVE CV
 
-Soy Yolanda estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia, se queréis conocer mi lado oscuro aquí os dejo mi red social favorita [_twitter_](https://twitter.com/yolanda_lillo?lang=es), si solo has venido a curiosear mis prácticas puedes obviar este comentario.
+Soy Yolanda estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia, se queréis conocer mi lado oscuro aquí os dejo mi red social favorita [_twitter_](https://twitter.com/yolanda_lillo?lang=es), si solo has venido a ver mis prácticas puedes obviar este comentario.
 
 
 ## ÍNDICES DE CONTENIDO
 
 Podemos acceder más fácilmente a la carpeta de cada una de las prácticas:
 * [**PRÁCTICA 0**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P0)
-  * Donde podemos ver ejemplos para empezar a trabajar en la asignatura
+  * Ejemplos para empezar a trabajar en la asignatura
 * [**PRÁCTICA 1**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P1) 
   * node.js
 * [**PRÁCTICA 2**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P2)
@@ -24,21 +24,48 @@ Podemos acceder más fácilmente a la carpeta de cada una de las prácticas:
 * [**PRÁCTICA 5**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P5)
   * Electron
 
-
-## BREVE CV
-
-Soy Yolanda un manchega estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia, se queréis conocer mi lado oscuro aquí os dejo mi red social favorita [_twitter_](https://twitter.com/yolanda_lillo?lang=es)
-
 ## DESCRIPCIÓN TÉCNICA
 
-## PANEL LATERAL ÍNDICE
+El equipo utilizado para realizar las prácticas es:
+
+![Ordenador](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/imagen%20pc.PNG)
+
+En algunas ocasiones monitor para ver todo más claro
+
+![Monitor](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/163079.png)
+
+También se hace uso de programas de edición como Visual Studio Code
+
+![Firefox](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/icono%20firefox.jpg)
+
+Y navegadores como Firefox
+
+![Visual Studio Code](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/logo.png)
 
 ## ENLACES
+Enlaces importanes externos necesarios para las practicas
+* Wiki de [OBIJUAN](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+* Enlace para comprar [café](https://www.carrefour.es/supermercado/cafe-molido-mezcla-la-estrella-250-g-la-estrella/R-538001430/p)
+* Música para que no decaiga el animo 
+  1. [Playlist 1](https://open.spotify.com/user/11183880727/playlist/0jbJGXiNPaghmtMxXqYkZq)
+  2. [Playlist 2](https://open.spotify.com/user/11183880727/playlist/0jbJGXiNPaghmtMxXqYkZq)
+
+
 
 ## LICENCIA
+![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
 
-## CRÉDITOS
+### Notas de las practicas 
 
+|         | P1 | P2| P3| P4 | P5|
+|---------|-------|------|------|------|------|
+|  FUNCIONAMIENTO BÁSICO |   Enviado para calificar   |   Pendiente  |   Pendiente  |  Pendiente   |  Pendiente   |
+|  MEJORAS |   Enviado para calificar   |   Pendiente|   Pendiente  |  Pendiente   |  Pendiente   |
+|  NOTA FINAL |   Enviado para calificar   |   Pendiente  |   Pendiente  |  Pendiente  |  Pendiente   |
 
+#### Otras cosas relevantes
+*Todo el contenido que aparece es público
+
+ 
 
 
