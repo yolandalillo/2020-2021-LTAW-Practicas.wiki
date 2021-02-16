@@ -5,7 +5,7 @@ Bienvenidos a mi wiki 2020-2021-LTAW-Practicas!
 
 ## BREVE CV
 
-Soy Yolanda estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia, se queréis conocer mi lado oscuro aquí os dejo mi red social favorita [_twitter_](https://twitter.com/yolanda_lillo?lang=es)
+Soy Yolanda estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia, se queréis conocer mi lado oscuro aquí os dejo mi red social favorita [_twitter_](https://twitter.com/yolanda_lillo?lang=es), si solo has venido a curiosear mis prácticas puedes obviar este comentario.
 
 
 ## ÍNDICES DE CONTENIDO
