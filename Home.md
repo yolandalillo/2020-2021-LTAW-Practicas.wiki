@@ -23,7 +23,11 @@ Podemos acceder más fácilmente a la carpeta de cada una de las prácticas:
   * Websocket
 * [**PRÁCTICA 5**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P5)
   * Electron
-* [DESCRIPCIÓN TÉCNICA](DESCRIPCIÓN-TÉCNICA)
+* [DESCRIPCIÓN TÉCNICA](#descripci%C3%93n-t%C3%89cnica)
+* [ENLACES](#enlaces)
+* [LICENCIA](#licencia)
+* [Notas de la práctica](#notas-de-las-practicas)
+* [Otros](#otras-cosas-relevantes)
 
 ## DESCRIPCIÓN TÉCNICA
 
