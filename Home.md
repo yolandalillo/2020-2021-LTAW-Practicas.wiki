@@ -50,7 +50,7 @@ Y navegadores como Firefox
 ## ENLACES
 Enlaces importanes externos necesarios para las practicas
 * Wiki de [OBIJUAN](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
-* Enlace para comprar [café](https://www.carrefour.es/supermercado/cafe-molido-mezcla-la-estrella-250-g-la-estrella/R-538001430/p)
+* Enlace para comprar [café](https://www.lachaiteca.com/cafe-a-granel/)
 * Música para que no decaiga el ánimo 
   1. [Playlist 1](https://open.spotify.com/user/11183880727/playlist/0jbJGXiNPaghmtMxXqYkZq)
   2. [Playlist 2](https://open.spotify.com/user/11183880727/playlist/0jbJGXiNPaghmtMxXqYkZq)
