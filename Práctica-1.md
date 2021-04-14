@@ -6,7 +6,7 @@ Bienvenidos a mi wiki 2020-2021-LTAW-Practicas!
 ## ÍNDICES DE CONTENIDO
 
 * [MANUAL DE USUARIO](#descripci%C3%93n-t%C3%89cnica)
-* [DOCUMENTACIÓN TECNICA](#enlaces)
+* [DOCUMENTACIÓN TECNICA](#documentaciÓn-tÉcnica)
 
 ## MANUAL DE USUARIO
 
