@@ -8,6 +8,32 @@
 
 ## MANUAL DE USUARIO
 
+¡Bienvenidos a la floristería tierra viva!
+
+Para poner en funcionamiento esta práctica debemos:
+* En primer lugar, descargar todos los archivos necesarios para poner la página en funcionamiento.
+![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/captura11.PNG)
+* Después abrimos el terminal y ponemos el siguiente comando
+![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/terminal.PNG)
+* De este modo, iniciaremos el servidor de nuestra página web.
+* A continuación abrimos un navegador, lo más recomendable es abrir Firefox e introducimos la dirección IP de localhost (127.0.0.1) y el puerto donde escucha el servidor (8080).
+* Ahora ya podemos navegar por nuestra página web y por cada uno de sus apartados.
+![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/inicio.PNG)
+
+
+* Podemos elegir entre 4 tipos de productos:
+1. Flores
+![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/flores.PNG)
+2. Ramos
+![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/ramos.PNG)
+3. Plantas
+![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/plantas.PNG)
+4. Regalos
+![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/regalo.PNG)
+
+* También se puede obtener más información sobre nuestra tienda y el contacto.
+* Por cierto, tranquilitos que el carrito todavía no funciona, estamos en proceso.
+
 ## DOCUMENTACIÓN TÉCNICA
 
 ## LICENCIA
