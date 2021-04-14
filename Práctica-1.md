@@ -47,9 +47,17 @@ Nuestra página principal (tienda.html), tiene su propia hoja de estilo. En la p
    1. En su cabecera: Tipo de texto (UTF-8),link a las hojas de estilo de css del resto de productos, el icono de la página, el título de la página....
    2. En su cuerpo: Barra de inicio, carrito, contacto, más sobre nosotros, también podemos ver cada uno de los documentos html que hemos utilizado en los que cada uno de ellos tiene su propio archivo css, también tenemos el logo y cada una de las imágenes de los productos.
       
-
-
 * Back-end
+
+Debemos recordar que el back-end es la parte o rama del desarrollo web encargada de que toda la lógica de una página funcione. Consiste en el conjunto de acciones que pasan dentro de una web, pero que no podemos ver. Un ejemplo de esto es la comunicación con el servidor.
+
+En nuestra tienda solo tenemos un archivo JavaScript en el que encontramos:
+   1. Importación de los módulos que se utilizan.
+   2. Indicamos el puerto que vamos a utilizar, en este caso, 8080.
+   3. Mensaje de arranque de servidor.
+   4. Creación del servidor.
+   5. Activamos el servidor, así escuchará en el puerto que le hemos definido.
+   6. Mensaje de inicio del servicio.
 
 ## LICENCIA
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
