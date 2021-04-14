@@ -44,8 +44,8 @@ Programas: Visual Studio Code, Navegador Firefox, Nodejs
 Debemos recordar que el front-end consiste en la conversión de datos en una interfaz gráfica para que el usuario pueda ver e interactuar con la información de forma digital usando HTML, CSS y JavaScript
 
 Nuestra página principal (tienda.html), tiene su propia hoja de estilo. En la página principal donde podemos ver:
-  * En su cabecera: Tipo de texto (UTF-8),link a las hojas de estilo de css del resto de productos, el icono de la página, el título de la página....
-  * En su cuerpo: Barra de inicio, carrito, contacto, más sobre nosotros, tambien podemos ver cada uno de los documentos html que hemos utilizado en los que cada uno de ellos tiene su propio archivo css, también tenemos el logo y cada una de las imágenes de los productos.
+   En su cabecera: Tipo de texto (UTF-8),link a las hojas de estilo de css del resto de productos, el icono de la página, el título de la página....
+   En su cuerpo: Barra de inicio, carrito, contacto, más sobre nosotros, tambien podemos ver cada uno de los documentos html que hemos utilizado en los que cada uno de ellos tiene su propio archivo css, también tenemos el logo y cada una de las imágenes de los productos.
       
 
 
