@@ -38,8 +38,8 @@ Para poner en funcionamiento esta práctica debemos:
 
 ## LICENCIA
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
- # Servidor web
- # Front-end
+* Servidor web
+* Front-end
 
 
 
