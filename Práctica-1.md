@@ -5,8 +5,8 @@ Bienvenidos a la práctica 1
 
 ## ÍNDICES DE CONTENIDO
 
-* [MANUAL DE USUARIO](#manual-de-usuario)
-* [DOCUMENTACIÓN TECNICA](#documentaciÓn-tÉcnica)
+* [Manual de usuario](#manual-de-usuario)
+* [Documentación técnica](#documentaciÓn-tÉcnica)
 
 ## MANUAL DE USUARIO
 
