@@ -1,4 +1,4 @@
-Bienvenidos a mi wiki 2020-2021-LTAW-Practicas!
+Bienvenidos a la práctica 1
 
 # PORTADA 
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/portada1.PNG)
