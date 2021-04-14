@@ -22,13 +22,13 @@ Para poner en funcionamiento esta práctica debemos:
 
 
 * Podemos elegir entre 4 tipos de productos:
-1. Flores
+  1. Flores
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/flores.PNG)
-2. Ramos
+  2. Ramos
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/ramos.PNG)
-3. Plantas
+  3. Plantas
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/plantas.PNG)
-4. Regalos
+  4. Regalos
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/regalo.PNG)
 
 * También se puede obtener más información sobre nuestra tienda y el contacto.
