@@ -17,7 +17,7 @@ Estos comando son necesarios para poder tener una comunicación entre cliente y 
 
 * En segundo lugar, descargamos todos lo archivos necesarios que vemos en la carpeta.
 * En tercer lugar, abrimos un navegador y ejecutamos:
-     ---> node chat-server.js
+  *  ---> node chat-server.js
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/p3img3.PNG)
 
 * En cuarto lugar, abrimos Firefox e introducimos la dirección IP de localhost (127.0.0.1) o directamente localhost y el puerto donde escucha el servidor (8080).
@@ -35,7 +35,5 @@ Estos comando son necesarios para poder tener una comunicación entre cliente y 
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/p3img2.PNG)
 
 Estos datos solo los recibirá el usuario que lo solicite.
-
-
 
 ## DOCUMENTACIÓN TÉCNICA
