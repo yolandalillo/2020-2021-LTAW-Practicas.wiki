@@ -23,10 +23,10 @@ Estos comando son necesarios para poder tener una comunicación entre cliente y 
 * Para conectar más usuarios, volvemos a repetir el paso cuatro en otra pestaña del navegador. 
 * Cuando conectamos un nuevo usuario, este recibe un mensaje de bienvenida al chat y también sabe que número de usuario es.
 * El servidor, o usuario interpreta los siguientes comandos:
-* *  /help: Devuelve la lista con todos los comandos soportados
-** /list: Devuelve número de usuarios conectados
-** /hello: Devuelve el saludo del servidor
-** /date: Devuelve la fecha y la hora
+  *  /help: Devuelve la lista con todos los comandos soportados
+  *  /list: Devuelve número de usuarios conectados
+  *  /hello: Devuelve el saludo del servidor
+  *  /date: Devuelve la fecha y la hora
 Estos datos solo los recibirá el usuario que lo solicite.
 
 
