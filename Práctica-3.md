@@ -12,6 +12,7 @@ Para poner en funcionamiento esta práctica debemos:
 * En primer lugar, hay que instalar express y WebSocket utilizando para ello los siguientes comandos:
   *  ---> npm install express
   *  ---> npm install socket.io
+
 Estos comando son necesarios para poder tener una comunicación entre cliente y servidor.
 
 * En segundo lugar, descargamos todos lo archivos necesarios que vemos en la carpeta.
