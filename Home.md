@@ -11,17 +11,23 @@ Soy Yolanda estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia, se
 ## ÍNDICES DE CONTENIDO
 
 Podemos acceder más fácilmente a la carpeta de cada una de las prácticas:
+
 * [**PRÁCTICA 0**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P0)
-  * Ejemplos para empezar a trabajar en la asignatura
+  * Puesta en marcha del repositorio de Github
+  * Instalación de VSCode
+  * Toma de contacto con VSCode
+  * Manejar github desde VSCode
+  * Puesta en marcha de la wiki del repo de prácticas
+  * Practicar con Markdown
+  * Hacer la página de la wiki de la práctica 0
+  * Practicar con VSCode y Github
 * [**PRÁCTICA 1**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P1) 
   * node.js
 * [**PRÁCTICA 2**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P2)
-  * Django
-* [**PRÁCTICA 3**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P3)
   * Interacción cliente servidor
+* [**PRÁCTICA 3**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P3)
+  * Websockets
 * [**PRÁCTICA 4**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P4)
-  * Websocket
-* [**PRÁCTICA 5**](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/tree/main/P5)
   * Electron
 * [DESCRIPCIÓN TÉCNICA](#descripci%C3%93n-t%C3%89cnica)
 * [ENLACES](#enlaces)
