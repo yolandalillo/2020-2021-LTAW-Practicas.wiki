@@ -39,7 +39,8 @@ d. Así como el logo e imágenes y más diseño aunque no este del todo bonito y
 Se lleva a cabo la programación de un servidor web utilizando `nodejs` para así tener nuevas características en nuestra tienda con respecto a la anterior (práctica 1). En esta práctica se van añadir mecanismos para permitir una interación entre cliente y servidor.Las páginas que nos devuelve el servidor son dinámicas, y contendrán información generada al vuelo. Además nuestra incluye registro de usuarios, carrito de la compra, búsqueda con autocompletado y el procesamiento de la compra.
 
 A continuación, vemos como se ha ido haciendo el servidor principal `tienda.js`:
+
 1. 
 
-## LICENCIA
+### LICENCIA
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
