@@ -44,3 +44,4 @@ A continuación, vemos como se ha ido haciendo el servidor principal `tienda.js`
 
 ### LICENCIA
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
+Práctica creada por Yolanda Lillo Mata
