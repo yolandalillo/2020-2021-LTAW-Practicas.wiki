@@ -29,7 +29,9 @@ Observamos una página principal en la que podemos ver:
 a. La barra de búsqueda de artículos.
 
 b. 4 artículos, con sus características además de su respectivo carrito y formulario.
+
 c. Acceso al login, para poder realizar el pedido.
+
 d. Así como el logo e imágenes y más diseño aunque no este del todo bonito y pueda producir algo de TOC a las personas muy sensibles.
   
 * Back-end
