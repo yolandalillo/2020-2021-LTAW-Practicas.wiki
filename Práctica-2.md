@@ -23,3 +23,6 @@ Programas: Visual Studio Code, Navegador Firefox, Nodejs
 
 * Front-end
 * Back-end
+
+## LICENCIA
+![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
