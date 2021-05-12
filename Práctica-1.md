@@ -61,6 +61,3 @@ En nuestra tienda solo tenemos un archivo JavaScript en el que encontramos:
 
 ## LICENCIA
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
-
-
-
