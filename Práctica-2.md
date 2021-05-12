@@ -26,11 +26,11 @@ Programas: Visual Studio Code, Navegador Firefox, Nodejs
 
 Observamos una página principal en la que podemos ver:
 
-    La barra de búsqueda de artículos
+La barra de búsqueda de artículos
 
-    4 artículos, con sus características además de su respectivo carrito y formulario.
+4 artículos, con sus características además de su respectivo carrito y formulario.
 
-    Acceso al login, para poder realizar el pedido.
+Acceso al login, para poder realizar el pedido.
   
 * Back-end
 
