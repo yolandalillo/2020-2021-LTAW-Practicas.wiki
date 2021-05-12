@@ -59,5 +59,6 @@ En nuestra tienda solo tenemos un archivo JavaScript en el que encontramos:
    5. Activamos el servidor, así escuchará en el puerto que le hemos definido.
    6. Mensaje de inicio del servicio.
 
-## LICENCIA
+### LICENCIA
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
+Práctica creada por Yolanda Lillo Mata
