@@ -18,7 +18,6 @@ Para poner en funcionamiento esta práctica debemos:
 ## DOCUMENTACIÓN TÉCNICA
 
 Sistema operativo usado: Windows 10, Ubuntu o Mac
-
 Programas: Visual Studio Code, Navegador Firefox, Nodejs
 
 * Front-end
