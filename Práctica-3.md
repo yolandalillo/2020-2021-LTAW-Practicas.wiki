@@ -38,6 +38,8 @@ Estos datos solo los recibirá el usuario que lo solicite.
 
 Ya podréis disfrutar de una conversación amigable.
 
+Por cierto, dentro de poco intentaremos tener alguna mejora.
+
 ## DOCUMENTACIÓN TÉCNICA
 
 Sistema operativo usado: Windows 10, Ubuntu o Mac
