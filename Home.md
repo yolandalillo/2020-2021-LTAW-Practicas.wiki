@@ -50,11 +50,10 @@ Y navegadores como Firefox
 ## ENLACES
 Enlaces importanes externos necesarios para las practicas
 * Wiki de [OBIJUAN](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
-* Enlace para comprar [café](https://www.lachaiteca.com/cafe-a-granel/)
-* Música para que no decaiga el ánimo 
+* Enlace para comprar [café](https://www.lachaiteca.com/cafe-a-granel/), muy necesario para todo ingeniero.
+* Música para que no decaiga el ánimo mientras realizas las prácticas
   1. [Playlist 1](https://open.spotify.com/user/11183880727/playlist/0jbJGXiNPaghmtMxXqYkZq)
   2. [Playlist 2](https://open.spotify.com/user/11183880727/playlist/0jbJGXiNPaghmtMxXqYkZq)
-
 
 
 ## LICENCIA
