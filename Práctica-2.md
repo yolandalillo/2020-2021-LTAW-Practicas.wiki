@@ -26,11 +26,13 @@ Programas: Visual Studio Code, Navegador Firefox, Nodejs
 
 Observamos una página principal en la que podemos ver:
 
-La barra de búsqueda de artículos
+a. La barra de búsqueda de artículos
 
-4 artículos, con sus características además de su respectivo carrito y formulario.
+b. 4 artículos, con sus características además de su respectivo carrito y formulario.
 
-Acceso al login, para poder realizar el pedido.
+c. Acceso al login, para poder realizar el pedido.
+
+d. Así como el logo e imágenes y más diseño aunque no este del todo bonito y pueda producir algo de TOC a las personas muy sensibles.
   
 * Back-end
 
