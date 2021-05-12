@@ -25,9 +25,12 @@ Programas: Visual Studio Code, Navegador Firefox, Nodejs
 * Front-end
 
 Observamos una página principal en la que podemos ver:
-       - La barra de búsqueda de artículos
-       - 4 artículos, con sus características además de su respectivo carrito y formulario.
-       - Acceso al login, para poder realizar el pedido.
+
+    La barra de búsqueda de artículos
+
+    4 artículos, con sus características además de su respectivo carrito y formulario.
+
+    Acceso al login, para poder realizar el pedido.
   
 * Back-end
 
