@@ -47,7 +47,7 @@ Programas: Visual Studio Code, Navegador Firefox, Nodejs
 
 * Front-end
 
-Nuestra página principal (chat.html), tiene su propia hoja de estilo (chat.css). En la página principal donde podemos ver:
+Nuestra página principal `chat.html`, tiene su propia hoja de estilo `chat.css`. En la página principal donde podemos ver:
    1. En su cabecera: Tipo de texto, título, icono, biblioteca socket.io, cliente que usa los socket.io.
    2. En su cuerpo: Título de chat, display, botón de enviar, pie de página.
 
