@@ -13,6 +13,7 @@ Para poner en funcionamiento esta práctica debemos:
 * Después abrimos el terminal y ponemos el siguiente comando:
 `node tienda.js`
 * A continuación abrimos un navegador, lo más recomendable es abrir Firefox e introducimos la dirección IP de localhost (127.0.0.1) y el puerto donde escucha el servidor (8080).
+* Para registrarte correctamente y ver su funcionamiento utiliza el usuario root o yolima
 
 Ahora ya puedes navegar por nuestra floristería y realizar tus compras.
 
