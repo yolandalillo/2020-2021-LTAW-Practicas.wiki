@@ -26,13 +26,10 @@ Programas: Visual Studio Code, Navegador Firefox, Nodejs
 
 Observamos una página principal en la que podemos ver:
 
-   a. La barra de búsqueda de artículos.
-
-   b. 4 artículos, con sus características además de su respectivo carrito y formulario.
-
-   c. Acceso al login, para poder realizar el pedido.
-
-   d. Así como el logo e imágenes y más diseño aunque no este del todo bonito y pueda producir algo de TOC a las personas muy sensibles.
+1. La barra de búsqueda de artículos.
+2. 4 artículos, con sus características además de su respectivo carrito y formulario.
+3. Acceso al login, para poder realizar el pedido.
+4. Así como el logo e imágenes y más diseño aunque no este del todo bonito y pueda producir algo de TOC a las personas muy sensibles.
   
 * Back-end
 
@@ -42,7 +39,7 @@ A continuación, vemos como se ha ido haciendo el servidor principal `tienda.js`
 
 1. Importamos los módulos.
 2. Indicamos el puerto que vamos a utilizar, en este caso, 8080.
-3. Declaramos todas las constantes que vamos a usar (tipo mime, archivos html...)
+3. Declaramos todas las constantes que vamos a usar (tipo mime, archivos HTML...)
 4. Creamos la listas variables con los datos de clientes registrados y productos disponibles,
 5. Creamos una función para procesar una cookie correspondiente a un usuario registrado.
 6. Creamos una función para procesar una cookie correspondiente al carrito.
