@@ -74,4 +74,5 @@ En este chat tenemos dos archivos JavaScript, uno para el servidor y otro para e
 
 ## LICENCIA
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
-      
+Práctica creada por Yolanda Lillo Mata
+  
