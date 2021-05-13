@@ -26,7 +26,7 @@ Programas: Visual Studio Code, Navegador Firefox, Nodejs
 
 Observamos una página principal en la que podemos ver:
 
-a. La barra de búsqueda de artículos.
+  *  La barra de búsqueda de artículos.
 
 b. 4 artículos, con sus características además de su respectivo carrito y formulario.
 
