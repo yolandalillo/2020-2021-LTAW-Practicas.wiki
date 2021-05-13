@@ -40,7 +40,16 @@ Se lleva a cabo la programación de un servidor web utilizando `nodejs` para as�
 
 A continuación, vemos como se ha ido haciendo el servidor principal `tienda.js`:
 
-1. 
+1. Importamos los módulos.
+2. Indicamos el puerto que vamos a utilizar, en este caso, 8080.
+3. Declaramos todas las constantes que vamos a usar (tipo mime, archivos html...)
+4. Creamos la listas variables con los datos de clientes registrados y productos disponibles,
+5. Creamos una función para procesar una cookie correspondiente a un usuario registrado.
+6. Creamos una función para procesar una cookie correspondiente al carrito.
+7. Creamos una función para obtener la lista de artículos añadidos al carrito, procesando la cookie correspondiente.
+8. Creamos del servidor (procesamos URL, obtenemos recurso, declaramos los casos para los distintos procesos…)
+9. Se activa el servidor en el puerto 8080.
+
 
 ### LICENCIA
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
