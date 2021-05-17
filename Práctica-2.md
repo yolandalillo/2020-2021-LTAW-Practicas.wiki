@@ -8,7 +8,7 @@
 
 ## MANUAL DE USUARIO
 Para poner en funcionamiento esta práctica debemos:
-* En primer lugar, descargar todos los archivos necesarios para poner la página en funcionamiento.
+* En primer lugar, descargar todos los archivos necesarios para poner la página en funcionamiento así como la carpeta de imágenes.
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/p2img1.PNG)
 * Después abrimos el terminal y ponemos el siguiente comando:
 `node tienda.js`
