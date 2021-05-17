@@ -37,7 +37,8 @@
 * MEJORAS: Se obtiene más información del sistema
 
 ## DOCUMENTACIÓN TÉCNICA
-* Front-end
+* **Front-end**
+
 Dentro de está práctica tenemos:
   *  Una carpeta **node_modules**, donde están los módulos instalados en `node`.
   *  Una carpeta **public**, donde están los archivos de la P3 necesarios para esta práctica, lo que consideramos cliente (`chat-client.js`, `chat.html`, `chat.css` y el icono).
@@ -47,7 +48,7 @@ Dentro de está práctica tenemos:
   *  Fichero **`index.html`**, archivo HTML donde se realiza el proceso de renderizado (interfaz gráfica).
   *  Fichero **`style.css`**, archivo CSS donde se realiza el proceso de renderizado (interfaz gráfica).
 
-* Back-end
+* **Back-end**
 
 Pasamos a explicar más detenidamente cada uno de los archivos que tenemos.
 
