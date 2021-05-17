@@ -55,10 +55,15 @@ Pasamos a explicar más detenidamente cada uno de los archivos que tenemos.
 
 Una parte de este fichero es similar al `chat-server.js` de la práctica 3, explicamos lo nuevo:
     ---> Variable para acceder a la ventana principal.
+
     ---> Definir el nuevo punto de entrada principal de mi aplicación web, que está dentro de la carpeta public.
+
     ---> Renderizar los mensajes y usuarios que ya teníamos de la practica anterior.
+
     ---> Función de inicio de elctron donde creamos su ventana principal, se deja el menú y se da acceso al sistema. Por último, cargamos la interfaz gráfica de HTML.
-    ---> Esperar a recibir los mensajes de botón apretado (Test) del proceso de renderizado. Al recibirlos se escribe una cadena en la consola
+
+    ---> Esperar a recibir los mensajes de botón apretado (Test) del proceso de renderizado. Al recibirlos se escribe una cadena en la consola.
+
     ---> Lanzar el servidor HTTP
 
   *  INDEX.JS
