@@ -23,6 +23,7 @@
 
 * Abrir un terminal localizado en la dirección donde tenemos la carpeta con los archivos de la aplicación, y ejecutamos la instrucción:
   *  `npm start`
+
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/p4img2.PNG)
 
 * Se inicia el servidor y se nos abrirá la aplicación ELECTRON donde veremos información relevante, usuarios conectados, mensaje de prueba y mensajes mandados.
