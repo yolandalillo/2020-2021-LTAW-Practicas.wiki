@@ -34,15 +34,20 @@
 
 * Y....¡Ya puedes utilizar mi CHAT SERVER!
 
-
-
-
-
-
-
+* MEJORAS: Se obtiene más información del sistema
 
 ## DOCUMENTACIÓN TÉCNICA
 * Front-end
+Dentro de está práctica tenemos:
+  *  Una carpeta **node_modules**, donde están los módulos instalados en `node`.
+  *  Una carpeta **public**, donde están los archivos de la P3 necesarios para esta práctica (`chat-client.js`, `chat.html`, `chat.css` y el icono).
+  *  Los ficheros **`package.json`** y **package-lock.json**, donde están las dependencias del programa.
+  *  Fichera 
+
+main.js. Programa principal del procesado principal de la web (servidor).
+index.html. Archivo html del proceso de renderizado, la interfaz gráfica.
+index.js. Archivo js del proceso de renderizado, la interfaz gráfica.
+style.css. Archivo css del proceso de renderizado, la interfaz gráfica.
 * Back-end
 
 
