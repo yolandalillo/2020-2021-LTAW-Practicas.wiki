@@ -47,15 +47,16 @@ Dentro de está práctica tenemos:
   *  Fichero **`index.html`**, archivo HTML donde se realiza el proceso de renderizado (interfaz gráfica).
   *  Fichero **`style.css`**, archivo CSS donde se realiza el proceso de renderizado (interfaz gráfica).
 
-index.html. Archivo html del proceso de renderizado, la interfaz gráfica.
-style.css. Archivo css del proceso de renderizado, la interfaz gráfica.
-
 * Back-end
-Pasamos a explicar más detenidamente cada uno de los archivos que tenemos
+
+Pasamos a explicar más detenidamente cada uno de los archivos que tenemos.
+
   *  MAIN.JS
   *  INDEX.JS
   *  INDEX.HTML
   *  STYLE.CSS
+    ---> Hoja de estilo de la página principal
+
 Para ver información sobre los archivos de la wiki ir a [Práctica 3](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-3#documentaci%C3%93n-t%C3%89cnica)
 
 ### LICENCIA
