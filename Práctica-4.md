@@ -29,7 +29,7 @@
 * Se inicia el servidor y se nos abrirá la aplicación ELECTRON donde veremos información relevante, usuarios conectados, mensaje de prueba y mensajes mandados.
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/p4img3.PNG)
 
-* Abrir un navegador como puede ser Firefox, e introduce la dirección IP de localhost (127.0.0.1) o directamente localhost y el puerto donde escucha el servidor (8080).
+* Abrir un navegador como puede ser Firefox, e introduce la dirección IP de localhost (127.0.0.1) o directamente localhost y el puerto donde escucha el servidor (8080). Realizar este paso tanta veces como usuarios quieras en el chat.
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/p4img4.PNG)
 
 * Y....¡Ya puedes utilizar mi CHAT SERVER!
