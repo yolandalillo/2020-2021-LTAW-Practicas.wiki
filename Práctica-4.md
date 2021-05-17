@@ -51,7 +51,7 @@ Dentro de está práctica tenemos:
 
 Pasamos a explicar más detenidamente cada uno de los archivos que tenemos.
 
-    **MAIN.JS**
+    **MAIN.JS
 
 Una parte de este fichero es similar al `chat-server.js` de la práctica 3, explicamos lo nuevo:
     ---> Variable para acceder a la ventana principal.
