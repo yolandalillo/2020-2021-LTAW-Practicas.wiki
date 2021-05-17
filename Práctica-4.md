@@ -40,16 +40,23 @@
 * Front-end
 Dentro de está práctica tenemos:
   *  Una carpeta **node_modules**, donde están los módulos instalados en `node`.
-  *  Una carpeta **public**, donde están los archivos de la P3 necesarios para esta práctica (`chat-client.js`, `chat.html`, `chat.css` y el icono).
-  *  Los ficheros **`package.json`** y **package-lock.json**, donde están las dependencias del programa.
-  *  Fichera 
+  *  Una carpeta **public**, donde están los archivos de la P3 necesarios para esta práctica, lo que consideramos cliente (`chat-client.js`, `chat.html`, `chat.css` y el icono).
+  *  Los ficheros **`package.json`** y **`package-lock.json`**, donde están las dependencias del programa.
+  *  Fichero **`main.js`**, archivo JS que es el programa principal de la web más conocido como el servidor.
+  *  Fichero **`index.js`**, archivo JS donde se realiza el proceso de renderizado (interfaz gráfica).
+  *  Fichero **`index.html`**, archivo HTML donde se realiza el proceso de renderizado (interfaz gráfica).
+  *  Fichero **`style.css`**, archivo CSS donde se realiza el proceso de renderizado (interfaz gráfica).
 
-main.js. Programa principal del procesado principal de la web (servidor).
 index.html. Archivo html del proceso de renderizado, la interfaz gráfica.
-index.js. Archivo js del proceso de renderizado, la interfaz gráfica.
 style.css. Archivo css del proceso de renderizado, la interfaz gráfica.
-* Back-end
 
+* Back-end
+Pasamos a explicar más detenidamente cada uno de los archivos que tenemos
+  *  MAIN.JS
+  *  INDEX.JS
+  *  INDEX.HTML
+  *  STYLE.CSS
+Para ver información sobre los archivos de la wiki ir a [Práctica 3](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-3#documentaci%C3%93n-t%C3%89cnica)
 
 ### LICENCIA
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
