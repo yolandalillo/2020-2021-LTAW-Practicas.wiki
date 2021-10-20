@@ -90,4 +90,5 @@ Para ver información sobre los archivos de la wiki ir a [Práctica 3](https://g
 
 ### LICENCIA
 ![](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/blob/main/P0/wiki/descarga.png)
+
 Práctica creada por Yolanda Lillo Mata
